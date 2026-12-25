@@ -388,7 +388,7 @@ function frame(now){
   /* 场景推进 */
   if (scene === 'gather'){
     stepParticles(dt);
-    if (sceneT > 6600){ retargetTree(); setScene('toTree'); }
+    if (sceneT > 5200){ retargetTree(); setScene('toTree'); }
   } else if (scene === 'toTree'){
     stepParticles(dt);
     if (sceneT > 3000){ setScene('treeHold'); }
